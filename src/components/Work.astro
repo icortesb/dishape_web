@@ -1,0 +1,57 @@
+---
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import SectionHeader from "./SectionHeader.astro";
+import { getLang, getDict } from "../i18n";
+import vaportec from "../assets/trabajos/vaportec.png";
+import apc from "../assets/trabajos/apc.png";
+import orca from "../assets/trabajos/orca.png";
+
+const lang = getLang(Astro);
+const t = getDict(lang).work;
+const shots = { vaportec, apc, orca } as const;
+---
+
+{/* Real work, each on its own artboard: the site's screenshot is the sheet's
+  one colour moment, cropped by the sheet's right and bottom edges. */}
+<div id="trabajos" class="scroll-mt-20">
+  <section class="shell mt-16">
+    <span class="board-label">{t.label}</span>
+    <div class="board p-6 sm:p-10 lg:p-14">
+      <SectionHeader title={t.title}>
+        <p class="text-[15px] leading-relaxed text-muted">{t.intro}</p>
+      </SectionHeader>
+    </div>
+  </section>
+
+  {
+    t.items.map((item) => (
+      <section class="shell mt-16">
+        <span class="board-label">{item.domain}</span>
+        <div class="board grid overflow-hidden lg:grid-cols-[1fr_1.5fr] lg:gap-20">
+          <div class="reveal flex flex-col items-start gap-3 p-6 sm:p-10 lg:self-end lg:py-14 lg:pr-0 lg:pl-14">
+            <h3 class="text-[clamp(1.6rem,3.6vw,3rem)] leading-[1.05] font-medium tracking-[-0.04em] text-ink">
+              {item.name}
+            </h3>
+            <p class="max-w-[30rem] text-[15px] leading-relaxed text-muted">{item.body}</p>
+            <p class="text-[13px] text-faint">{item.tags}</p>
+            <a href={item.url} target="_blank" rel="noopener" class="link mt-3 inline-flex items-center gap-1 text-[14px]">
+              {t.visit}
+              <Icon name="lucide:arrow-up-right" class="h-3.5 w-3.5" />
+            </a>
+          </div>
+          <div class="pl-6 sm:pl-10 lg:pt-14 lg:pl-0">
+            <Image
+              src={shots[item.key]}
+              alt={item.alt}
+              widths={[720, 1080, 1440]}
+              sizes="(min-width: 1024px) 700px, 100vw"
+              class="block h-[16rem] w-full rounded-tl-[3px] outline outline-1 -outline-offset-1 outline-line object-cover object-top-left sm:h-[22rem] lg:h-[28rem]"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+    ))
+  }
+</div>

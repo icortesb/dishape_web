@@ -5,6 +5,7 @@ export const es = {
       "La misma persona diseña, programa, publica y mantiene tu web. Diseño, desarrollo, infraestructura y analítica en un solo lugar, sin coordinar proveedores.",
   },
   nav: {
+    work: "Trabajos",
     services: "Servicios",
     ai: "IA",
     process: "Proceso",
@@ -33,7 +34,7 @@ export const es = {
   },
   trust: {
     // Datos de industria con fuente — usados como lente diagnóstica, no como resultados propios.
-    // Es intencional (autoridad por diagnóstico): no presentamos casos ni testimonios.
+    // Los casos reales van en la sección Trabajos; acá no hay testimonios.
     caption: "Lo que está en juego cuando un sitio está mal hecho",
     metrics: [
       { prefix: "", count: 53, suffix: "%", label: "abandona un sitio que tarda más de 3 s en cargar" },
@@ -55,6 +56,41 @@ export const es = {
       ["timer", "Menos fricción", "Sin reuniones entre equipos ni esperas entre proveedores. El proyecto avanza en una sola dirección."],
       ["wallet", "Menos costo", "Una sola persona en lugar de tres o cuatro proveedores. El presupuesto va al producto, no a coordinar el overhead."],
       ["layers", "Decisiones con criterio", "Cada decisión técnica se toma con el panorama completo: diseño, rendimiento, seguridad y escalabilidad alineados desde el inicio."],
+    ],
+  },
+  work: {
+    label: "Trabajos",
+    title: "Sitios hechos y en producción.",
+    intro: "Diseño, desarrollo, servidor y mantenimiento a cargo de la misma persona.",
+    visit: "Ver sitio",
+    items: [
+      {
+        key: "vaportec",
+        name: "Vaportec",
+        domain: "vaportec.com.ar",
+        url: "https://vaportec.com.ar",
+        body: "Fabricante de juntas rotativas en Munro. Sitio migrado de WordPress a Astro, en español e inglés, con catálogo de productos y panel propio para cargarlos.",
+        tags: "Diseño · Desarrollo · Migración · Servidor",
+        alt: "Portada del sitio de Vaportec",
+      },
+      {
+        key: "apc",
+        name: "APC Brokers",
+        domain: "apcbrokers.com.ar",
+        url: "https://apcbrokers.com.ar",
+        body: "Broker de seguros. Una página por cada seguro, con formulario de cotización que guarda cada pedido.",
+        tags: "Diseño · Desarrollo · Formularios · Servidor",
+        alt: "Portada del sitio de APC Brokers",
+      },
+      {
+        key: "orca",
+        name: "ORCA",
+        domain: "orca.dishape.dev",
+        url: "https://orca.dishape.dev",
+        body: "Software para call centers, producto propio. Web pública, demo en vivo y la aplicación completa.",
+        tags: "Producto · Diseño · Desarrollo · Infraestructura",
+        alt: "Portada del sitio de ORCA",
+      },
     ],
   },
   services: {
