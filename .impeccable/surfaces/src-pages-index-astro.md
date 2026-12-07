@@ -9,7 +9,7 @@ related_targets: ["src/pages/en/index.astro"]
 
 Scope: home `/` and `/en/`, extended to service pages, blog and audit. Mode: Persuade.
 Audience: profesionales y pymes que llegan por búsqueda, blog o auditoría. Action: agendar 10 min (Calendly) o WhatsApp.
-Proof: datos de industria con fuente; sin casos ni testimonios. Copy libre bajo docs/voice.md.
+Proof: Trabajos (Vaportec, APC Brokers, ORCA) right after the hero, one artboard per site with its screenshot cropped by the sheet edge; datos de industria con fuente; sin testimonios. Copy libre bajo docs/voice.md.
 Decision history: three concept rounds (libreta, cuaderno, cartel vial, etc.) rejected; user: "solo quiero que se vea linda". Took the standing exit, calibrated to rauno.me (favorite), Linear/Vercel, Stripe. Leaning rauno.me. Light and dark by system preference.
 
 ## Direction contract

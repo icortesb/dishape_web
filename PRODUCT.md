@@ -16,7 +16,7 @@ Sitio comercial de dishape: un profesional independiente que diseña, programa, 
 
 ## Positioning
 
-Una sola persona responde por todas las piezas (diseño, desarrollo, infraestructura, analítica, SEO), sin intermediarios ni margen de coordinación. La autoridad se demuestra con postura técnica y datos de industria, no con casos ni testimonios.
+Una sola persona responde por todas las piezas (diseño, desarrollo, infraestructura, analítica, SEO), sin intermediarios ni margen de coordinación. La autoridad se demuestra con trabajos reales en producción (sección Trabajos), postura técnica y datos de industria. Sin testimonios.
 
 ## Operating Context
 
@@ -26,7 +26,7 @@ Sitio estático en Astro 6 con Tailwind v4, bilingüe (español en `/`, inglés 
 
 - Contacto por formulario, WhatsApp y Calendly (`src/site.ts`).
 - Mail público: dishape.dev@gmail.com.
-- No hay casos propios, métricas ni testimonios, y es a propósito. No inventarlos.
+- Trabajos reales (desde 2026-12-07): Vaportec, APC Brokers y ORCA, solo esos tres. Sin métricas ni testimonios inventados.
 
 ## Brand Commitments
 
@@ -36,7 +36,7 @@ Sitio estático en Astro 6 con Tailwind v4, bilingüe (español en `/`, inglés 
 
 ## Evidence on Hand
 
-Datos de industria con fuente (Google, Deloitte, BrightEdge) en la sección `trust`. Firmas de mail y OG en `design/`. Sin casos ni testimonios.
+Datos de industria con fuente (Google, Deloitte, BrightEdge) en la sección `trust`. Firmas de mail y OG en `design/`. Capturas de los trabajos en `src/assets/trabajos/`. Sin testimonios.
 
 ## Product Principles
 
